@@ -1,0 +1,20 @@
+services:
+  api:
+    build: .
+    container_name: fastapi-crud
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./app:/app/app   # hot-reload friendly in dev
+    restart: unless-stopped
+
+  # Optional: swap to this for production (no volume mount)
+  # api:
+  #   build: .
+  #   ports:
+  #     - "8000:8000"
+  #   env_file:
+  #     - .env
+  #   restart: always

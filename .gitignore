@@ -1,0 +1,39 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+build/
+dist/
+.eggs/
+pip-wheel-metadata/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Environments ----
+.venv/
+.env
+.env.*
+.uv/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Editors / IDE ----
+.vscode/
+.idea/
+*.iml
+
+# ---- Logs ----
+*.log
+
+# ---- Local tooling ----
+.ipynb_checkpoints/
+
+# ---- Docker ----
+**/.dockerignore~
