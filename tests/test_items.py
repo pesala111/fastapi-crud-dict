@@ -27,7 +27,9 @@ async def test_health_check(client):
 
 
 async def test_create_item(client):
-    r = await client.post("/items/", json={"name": "Alice", "email": "alice@example.com"})
+    r = await client.post(
+        "/items/", json={"name": "Alice", "email": "alice@example.com"}
+    )
     assert r.status_code == 201
     data = r.json()
     assert data["id"] == 1
